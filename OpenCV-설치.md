@@ -32,9 +32,13 @@
 1. [ALL_BUILD] 프로젝트를 Debug 모드와 Release 모드에 대해 모두 빌드
 1. 빌드 디렉토리의 bin 및 install 폴더에 선택한 컴파일러에 따라 빌드 결과가 생성됨. 이게 좀 일관성 없게 생성되므로 잘 살펴서...
     - Visual Studio 2015인 경우
+
         헤더 : install/include
+      
         lib : lib/$(Configuration)
+
         DLL : bin/$(Configuration)
+
 1. 위 3 폴더를 원하는 위치로 복사하고 사용함.
 
 
